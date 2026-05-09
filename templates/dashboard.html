@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Dashboard</title>
+
+    <style>
+
+        * {
+
+            margin: 0;
+
+            padding: 0;
+
+            box-sizing: border-box;
+        }
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #0f172a,
+                    #020617
+                );
+
+            color: white;
+
+            min-height: 100vh;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+        }
+
+        .dashboard {
+
+            width: 90%;
+
+            max-width: 700px;
+
+            background:
+                rgba(255,255,255,0.05);
+
+            backdrop-filter: blur(12px);
+
+            border:
+                1px solid rgba(255,255,255,0.1);
+
+            border-radius: 25px;
+
+            padding: 50px;
+
+            text-align: center;
+
+            box-shadow:
+                0 0 30px rgba(0,255,150,0.15);
+        }
+
+        h1 {
+
+            font-size: 42px;
+
+            margin-bottom: 20px;
+
+            color: #00ff99;
+        }
+
+        p {
+
+            color: #cbd5e1;
+
+            margin-bottom: 35px;
+
+            line-height: 1.7;
+        }
+
+        .card {
+
+            background:
+                rgba(255,255,255,0.05);
+
+            border-radius: 18px;
+
+            padding: 25px;
+
+            margin-top: 20px;
+
+            border:
+                1px solid rgba(255,255,255,0.08);
+        }
+
+        .status {
+
+            color: #00ff99;
+
+            font-weight: bold;
+
+            margin-top: 10px;
+        }
+
+        .logout {
+
+            display: inline-block;
+
+            margin-top: 35px;
+
+            padding:
+                14px 35px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #00cc66,
+                    #00ff99
+                );
+
+            color: black;
+
+            text-decoration: none;
+
+            border-radius: 12px;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+        .logout:hover {
+
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 0 20px rgba(0,255,150,0.3);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <h1>
+            🔐 Welcome {{ username }}
+        </h1>
+
+        <p>
+            Your secure authentication system
+            is running successfully with
+            encrypted password storage,
+            protected sessions, and
+            SQL injection-safe queries.
+        </p>
+
+        <div class="card">
+
+            <h2>Security Status</h2>
+
+            <div class="status">
+                ✅ Secure Session Active
+            </div>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Security Features Enabled</h2>
+
+            <p>
+                bcrypt Hashing<br>
+                Session Management<br>
+                SQL Injection Protection<br>
+                Secure Authentication
+            </p>
+
+        </div>
+
+        <a
+            href="/logout"
+            class="logout"
+        >
+            Logout
+        </a>
+
+    </div>
+
+</body>
+
+</html>

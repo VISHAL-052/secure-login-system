@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>OTP Verification</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background-color: #0f172a;
+
+            color: white;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            height: 100vh;
+
+            margin: 0;
+        }
+
+        .container {
+
+            background:
+                rgba(255,255,255,0.05);
+
+            padding: 40px;
+
+            border-radius: 20px;
+
+            width: 350px;
+
+            text-align: center;
+
+            backdrop-filter: blur(10px);
+
+            box-shadow:
+                0 0 20px rgba(0,255,150,0.2);
+        }
+
+        h2 {
+
+            color: #00ff99;
+        }
+
+        input {
+
+            width: 100%;
+
+            padding: 12px;
+
+            margin-top: 20px;
+
+            border: none;
+
+            border-radius: 10px;
+
+            background: #1e293b;
+
+            color: white;
+
+            box-sizing: border-box;
+        }
+
+        button {
+
+            width: 100%;
+
+            padding: 12px;
+
+            margin-top: 20px;
+
+            border: none;
+
+            border-radius: 10px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #00cc66,
+                    #00ff99
+                );
+
+            font-weight: bold;
+
+            cursor: pointer;
+        }
+
+        .message {
+
+            margin-top: 20px;
+
+            color: #ff8080;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>🔐 OTP Verification</h2>
+
+        <form method="POST">
+
+            <input
+                type="text"
+                name="otp"
+                placeholder="Enter OTP"
+                required
+            >
+
+            <button type="submit">
+                Verify OTP
+            </button>
+
+        </form>
+
+        <div class="message">
+
+            {{ message }}
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Login</title>
+
+    <style>
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background-color: #0f0f0f;
+
+            color: white;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            height: 100vh;
+
+            margin: 0;
+        }
+
+        .container {
+
+            background-color: #1e1e1e;
+
+            padding: 40px;
+
+            border-radius: 15px;
+
+            width: 350px;
+
+            box-shadow:
+                0 0 20px rgba(0,255,100,0.2);
+        }
+
+        h2 {
+
+            text-align: center;
+
+            color: #00ff99;
+        }
+
+        input {
+
+            width: 100%;
+
+            padding: 12px;
+
+            margin-top: 12px;
+
+            border: none;
+
+            border-radius: 8px;
+
+            background-color: #2c2c2c;
+
+            color: white;
+
+            box-sizing: border-box;
+        }
+
+        button {
+
+            width: 100%;
+
+            padding: 12px;
+
+            margin-top: 20px;
+
+            border: none;
+
+            border-radius: 8px;
+
+            background-color: #00cc66;
+
+            color: white;
+
+            font-size: 16px;
+
+            cursor: pointer;
+        }
+
+        button:hover {
+
+            background-color: #00ff99;
+        }
+
+        .message {
+
+            margin-top: 20px;
+
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>🔐 Secure Login</h2>
+
+        <form method="POST">
+
+            <input
+                type="text"
+                name="username"
+                placeholder="Enter username"
+                required
+            >
+
+            <input
+                type="password"
+                name="password"
+                placeholder="Enter password"
+                required
+            >
+
+            <button type="submit">
+                Login
+            </button>
+
+        </form>
+
+        <div class="message">
+
+            {{ message }}
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
